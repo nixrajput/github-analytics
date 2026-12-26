@@ -1,0 +1,55 @@
+name: Bug report
+description: A page, a statistic or the sign-in does not work
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [existing issues](https://github.com/nixrajput/github-analytics/issues) first. If you can see private data of another user, use the security report instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect? Copy the error message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from the sign-in page. Name the time range you chose, "current year" or "all time".
+    validations:
+      required: true
+  - type: dropdown
+    id: whose-stats
+    attributes:
+      label: Whose statistics did you open?
+      description: The dashboard hides some numbers of other users on purpose.
+      options:
+        - My own
+        - Another user's
+        - None, the problem comes before that
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - github-analytics-dashboard.vercel.app
+        - My own deployment
+        - Local development
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Output of the browser console or the server. Remove tokens, cookies and `AUTH_` values first.
+      render: shell

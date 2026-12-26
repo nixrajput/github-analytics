@@ -1,0 +1,27 @@
+# <type>: <summary>
+#
+# - <one change and its reason>
+# - <another change>
+#
+# Types:
+#   feat      a new feature
+#   fix       a bug fix
+#   docs      documentation only
+#   refactor  code change without a change in behavior
+#   test      tests only
+#   chore     maintenance, such as dependency updates
+#   ci        workflows
+#   build     build system or runtime version
+#   perf      faster or smaller
+#
+# Rules:
+# - Subject: at most 50 characters, imperative ("add", not "added"), no trailing period.
+# - Leave one empty line before the body. Wrap the body at 72 characters.
+# - Leave out the body if the subject says it all.
+# - No co-author or "generated with" lines.
+#
+# Example:
+# fix: hide starred count for other users
+#
+# - Leave the field out of the query unless the viewer asks for their
+#   own login, because GitHub has no public-only filter for it.

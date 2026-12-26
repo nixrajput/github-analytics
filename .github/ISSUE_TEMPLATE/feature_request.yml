@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a statistic or an improvement for the dashboard
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the [existing issues](https://github.com/nixrajput/github-analytics/issues) first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What can you not see or do today, and why do you need it?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What should the dashboard show or do? If you know the field in GitHub's GraphQL API, name it.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: What do you use today instead?
