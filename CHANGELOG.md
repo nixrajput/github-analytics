@@ -2,6 +2,11 @@
 
 All notable changes to the GitHub Analytics Dashboard are listed here, newest first. Versions follow [Semantic Versioning](https://semver.org).
 
+## 0.3.5
+
+- The Code of Conduct now comes from the shared `nixrajput/.github` repo.
+- Dependabot keeps at most two update PRs open for each ecosystem.
+
 ## 0.3.4
 
 - Update Next.js to 16.5.3, which contains the eight security fixes of 16.5.2.
