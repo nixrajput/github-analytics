@@ -2,6 +2,10 @@
 
 All notable changes to the GitHub Analytics Dashboard are listed here, newest first. Versions follow [Semantic Versioning](https://semver.org).
 
+## 0.3.6
+
+- Fix a known vulnerability in `minimatch`, which only the linter uses, and the license links in the README.
+
 ## 0.3.5
 
 - The Code of Conduct now comes from the shared `nixrajput/.github` repo.
