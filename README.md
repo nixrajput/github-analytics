@@ -219,4 +219,4 @@ Your support helps me dedicate more time to developing high-quality, impactful p
 [repo]: https://github.com/nixrajput/github-analytics
 [issues]: https://github.com/nixrajput/github-analytics/issues
 [pulls]: https://github.com/nixrajput/github-analytics/pulls
-[license]: https://github.com/nixrajput/github-analytics/blob/master/LICENSE.md
+[license]: https://github.com/nixrajput/github-analytics/blob/master/LICENSE
